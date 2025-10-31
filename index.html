@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoldenMind Academy — Bosh sahifa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">GoldenMind <span>Academy</span></div>
+    <nav>
+      <a href="index.html" class="active">Bosh sahifa</a>
+      <a href="courses.html">Kurslar</a>  
+      <a href="tutors.html">O'qituvchilar</a>
+      <a href="about.html">Biz haqimizda</a>
+      <a href="contact.html">Aloqa</a>
+    </nav>
+  </header>
+
+  <!-- Main (hero — text, image, button below image) -->
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>GoldenMind Academy</h1>
+        <p>Bu yerda bilim — oltindan ham qimmat. Biz bilan o'zingni kelajagingni yarat!</p>
+      </div>
+
+      <div class="hero-img">
+        <img style="width: 800px; height: 500px;" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Students collaborating">
+      </div>
+
+      <!-- Kursga yozilish tugmasi endi rasm ostida -->
+      <div class="hero-cta">
+        <button onclick="location.href='courses.html'" class="btn">Kurslarga yozilish</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> GoldenMind Academy. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

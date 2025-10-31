@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #d4af37;
+  line-height: 1.6;
+}
+
+
+header {
+  background: #111;
+  padding: 20px 0;
+  text-align: center;
+  border-bottom: 2px solid #d4af37;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #d4af37;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #d4af37;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+main {
+  padding: 40px;
+  text-align: center;
+}
+
+main h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+main p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  font-size: 1rem;
+  color: #f1f1f1;
+}
+
+
+button, .btn {
+  background-color: #d4af37;
+  color: #0d0d0d;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+button:hover, .btn:hover {
+  background-color: #b8962f;
+}
+
+footer {
+  text-align: center;
+  background: #111;
+  padding: 20px 0;
+  border-top: 2px solid #d4af37;
+  margin-top: 50px;
+  color: #d4af37;
+  font-size: 0.9rem;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #1a1a1a;
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #222;
+}
